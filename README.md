@@ -4,7 +4,7 @@ Desenvolvedor Full-Stack
 
 ---
 
-Olá! Sou o Robson, desenvolvedor full-stack júnior com foco em Ruby on Rails e em programação orientada a objetos, e graduando em Engenharia de Software.
+Olá! Sou o Robson, desenvolvedor full-stack júnior com foco em programação orientada a objetos, e graduando em Engenharia de Software.
 
 Programo desde 2024. Hoje trabalho principalmente com Rails, PostgreSQL e Hotwire, e já atuei em sistemas reais em produção como freelancer remoto: refatorei bibliotecas PHP legadas, corrigi bugs críticos, integrei APIs e reconfiguração de hospedagem.
 
