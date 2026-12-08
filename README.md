@@ -1,14 +1,16 @@
 # Robson Mesquita
 
-Desenvolvedor Full-Stack | Ruby on Rails 
+Desenvolvedor Full-Stack
 
 ---
 
-Olá! Sou o Robson, desenvolvedor full-stack júnior com foco em Ruby on Rails e estudante de Engenharia de Software.
+Olá! Sou o Robson, desenvolvedor full-stack júnior com foco em Ruby on Rails e em programação orientada a objetos, e graduando em Engenharia de Software.
 
-Programo desde 2024. Hoje trabalho principalmente com Rails, PostgreSQL e Hotwire, e já atuei em sistemas reais em produção como freelancer remoto: refatorei bibliotecas PHP legadas, corrigi bugs críticos em JavaScript, HTML e CSS, integrei APIs e reconfigurei a hospedagem para acabar com as quedas do sistema.
+Programo desde 2024. Hoje trabalho principalmente com Rails, PostgreSQL e Hotwire, e já atuei em sistemas reais em produção como freelancer remoto: refatorei bibliotecas PHP legadas, corrigi bugs críticos, integrei APIs e reconfiguração de hospedagem.
 
-Antes da tecnologia, passei mais de 10 anos em funções de contato direto com clientes. Por isso sei ouvir o problema do usuário, reproduzir o erro, explicar a solução sem jargão e cumprir prazos.
+Antes da tecnologia, passei mais de 10 anos trabalhando diretamente com pessoas, entre clientes, colegas e equipes. Foi lá que aprendi a trabalhar em time, explicar com clareza e cumprir prazos.
+
+Estou sempre em busca de conhecimento e aprimoramento.
 
 ---
 
