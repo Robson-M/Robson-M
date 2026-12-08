@@ -4,9 +4,11 @@ Desenvolvedor Full-Stack | Ruby on Rails
 
 ---
 
-Olá! Sou Robson, desenvolvedor full-stack júnior, estudante de Engenharia de Software e apaixonado por construir coisas que funcionam de verdade.
-Comecei minha jornada no desenvolvimento em 2024 de forma autodidata e, desde então, venho acumulando experiência prática através de freelances e trabalho voluntário. Já trabalhei com manutenção de sistemas reais, correção de bugs, refatoração de código legado e implementação de novas funcionalidades.
-Gosto de aprender coisas novas e não tenho medo de código legado.
+Olá! Sou o Robson, desenvolvedor full-stack júnior com foco em Ruby on Rails e estudante de Engenharia de Software.
+
+Programo desde 2024. Hoje trabalho principalmente com Rails, PostgreSQL e Hotwire, e já atuei em sistemas reais em produção como freelancer remoto: refatorei bibliotecas PHP legadas, corrigi bugs críticos em JavaScript, HTML e CSS, integrei APIs e reconfigurei a hospedagem para acabar com as quedas do sistema.
+
+Antes da tecnologia, passei mais de 10 anos em funções de contato direto com clientes. Por isso sei ouvir o problema do usuário, reproduzir o erro, explicar a solução sem jargão e cumprir prazos.
 
 ---
 
